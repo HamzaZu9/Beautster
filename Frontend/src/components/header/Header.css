@@ -1,0 +1,129 @@
+header {
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+header>* {
+    box-sizing: border-box;
+}
+
+/* Align header content with page content */
+header {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ===== 3 columns (logo / nav / login) ===== */
+header>.logo,
+header>nav,
+header>.login {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+/* Logo */
+header .logo h1 {
+    font-size: 20px;
+    margin: 0;
+    letter-spacing: 0.2px;
+}
+
+header .logo h1 span {
+    color: #b1004b;
+    font-size: 14px;
+    margin-left: 4px;
+}
+
+header .logo a {
+    text-decoration: none;
+    color: #b1004b;
+}
+
+header .logo a:hover {
+    opacity: 0.85;
+}
+
+/* Center nav */
+header nav {
+    justify-content: center;
+    gap: 24px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+/* ===== Buttons base reset ===== */
+header nav button,
+header .login button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    transition: background 150ms ease, color 150ms ease, transform 150ms ease;
+    white-space: nowrap;
+}
+
+/* ===== Nav button hover (nice) ===== */
+header nav button {
+    color: #555;
+}
+
+header nav button:hover {
+    background: #f2f4f7;
+    color: #b1004b;
+    transform: translateY(-1px);
+}
+
+header nav button:active {
+    transform: translateY(0px);
+}
+
+/* ===== Login area ===== */
+header .login {
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+/* Signup button (ghost) */
+header .login button:first-child {
+    color: #111;
+}
+
+header .login button:first-child:hover {
+    background: #b1004b;
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+/* Login button (primary) */
+header .login button:last-child {
+    background: #b1004b;
+    color: #fff;
+    padding: 8px 14px;
+}
+
+header .login button:last-child:hover {
+    background: #8b0038;
+    transform: translateY(-1px);
+}
+
+header .login button:last-child:active {
+    transform: translateY(0px);
+}
+
+/* Keyboard focus (important) */
+header nav button:focus-visible,
+header .login button:focus-visible,
+header .logo a:focus-visible {
+    outline: 2px solid #000;
+    outline-offset: 2px;
+}

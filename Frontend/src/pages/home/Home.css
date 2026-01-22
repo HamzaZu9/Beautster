@@ -1,0 +1,276 @@
+.home {
+    width: 100%;
+    padding: 24px 0 40px;
+}
+
+/* ===== HERO ===== */
+.hero {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.hero__tag {
+    color: #666;
+    margin: 0 0 8px;
+    font-size: 14px;
+}
+
+.hero__title {
+    margin: 0;
+    font-size: 38px;
+    line-height: 1.1;
+}
+
+.hero__title span {
+    color: #b1004b;
+}
+
+.hero__desc {
+    color: #555;
+    margin: 12px 0 18px;
+    max-width: 520px;
+    line-height: 1.6;
+}
+
+.hero__actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px 14px;
+    cursor: pointer;
+    background: #fff;
+    transition: background 150ms ease, color 150ms ease, border-color 150ms ease, transform 150ms ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn:active {
+    transform: translateY(0px);
+}
+
+.btn--primary {
+    background: #b1004b;
+    color: #fff;
+    border-color: #b1004b;
+}
+
+.btn--primary:hover {
+    background: #8b0038;
+    border-color: #8b0038;
+}
+
+.btn--ghost:hover {
+    background: #f5f5f5;
+    color: #b1004b;
+    border-color: #b1004b;
+}
+
+.hero__chips {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.chip {
+    border: 1px solid #eee;
+    background: #fafafa;
+    border-radius: 999px;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.chip:hover {
+    background: #f0f0f0;
+    border-color: #b1004b;
+    color: #b1004b;
+}
+
+.hero__image img {
+    width: 100%;
+    border-radius: 16px;
+    display: block;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+    max-width: 1100px;
+    margin: 28px auto 0;
+    padding: 0 16px;
+}
+
+.section__head h3 {
+    margin: 0;
+}
+
+.section__head p {
+    margin: 6px 0 16px;
+    color: #666;
+}
+
+/* ===== CARDS (Services) ===== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.card {
+    text-align: left;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 14px;
+    padding: 0;
+    /* لأننا صرنا cards بصور */
+    overflow: hidden;
+    cursor: pointer;
+    transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.card:hover {
+    border-color: #b1004b;
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.06);
+    transform: translateY(-2px);
+}
+
+.card__img {
+    height: 140px;
+    background: #f2f2f2;
+}
+
+.card__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card__body {
+    padding: 14px;
+}
+
+.card__body h4 {
+    margin: 0 0 6px;
+}
+
+.card:hover .card__body h4 {
+    color: #b1004b;
+}
+
+.card__body p {
+    margin: 0;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ===== How it works ===== */
+.section--muted {
+    background: #fafafa;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    padding: 18px 0 28px;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.step {
+    display: flex;
+    gap: 12px;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 14px;
+    padding: 14px;
+}
+
+.step__num {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #b1004b;
+    color: #fff;
+    font-weight: 700;
+}
+
+/* ===== CTA ===== */
+.cta {
+    max-width: 1100px;
+    margin: 28px auto;
+    padding: 20px 16px;
+    text-align: center;
+    border: 2px solid #b1004b;
+    border-radius: 16px;
+    background: rgba(177, 0, 75, 0.02);
+}
+
+.cta h3 {
+    margin: 0;
+}
+
+.cta p {
+    margin: 8px 0 14px;
+    color: #666;
+}
+
+/* ===== Focus (Keyboard) ===== */
+.btn:focus-visible,
+.chip:focus-visible,
+.card:focus-visible {
+    outline: 2px solid #b1004b;
+    outline-offset: 2px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .hero__title {
+        font-size: 30px;
+    }
+
+    .hero__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
